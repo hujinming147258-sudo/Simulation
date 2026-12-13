@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#111C31"/>
+      <stop offset="100%" stop-color="#0D1729"/>
+    </linearGradient>
+    <radialGradient id="ambientLeft" cx="20%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambientRight" cx="85%" cy="68%" r="45%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <pattern id="geoGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="300" rx="22" fill="url(#heroBg)"/>
+  <rect width="960" height="300" rx="22" fill="url(#geoGrid)"/>
+  <rect width="960" height="300" rx="22" fill="url(#ambientLeft)"/>
+  <rect width="960" height="300" rx="22" fill="url(#ambientRight)"/>
+
+  <!-- Subtle topographic contour arcs -->
+  <path d="M580,20 C670,95 790,50 960,120" fill="none" stroke="#60A5FA" stroke-opacity="0.13" stroke-width="1.2"/>
+  <path d="M540,65 C655,140 800,90 960,175" fill="none" stroke="#60A5FA" stroke-opacity="0.09" stroke-width="1.2"/>
+  <path d="M630,275 C730,195 835,235 950,190" fill="none" stroke="#38BDF8" stroke-opacity="0.11" stroke-width="1.2"/>
+
+  <!-- Main frosted glass container -->
+  <rect x="34" y="34" width="892" height="232" rx="20" fill="url(#glassCard)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+
+  <!-- Embedded App Icon -->
+  <g transform="translate(68, 66)">
+    <rect x="0" y="0" width="96" height="96" rx="22" fill="url(#iconGrad)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle cx="48" cy="48" r="27" fill="#FFFFFF" fill-opacity="0.18"/>
+    <path fill="#FFFFFF" transform="translate(-1.5,-1.5) scale(0.91)" d="M54,28c-10.49,0 -19,8.51 -19,19c0,14.25 19,33 19,33s19,-18.75 19,-33c0,-10.49 -8.51,-19 -19,-19zM54,54c-3.87,0 -7,-3.13 -7,-7s3.13,-7 7,-7s7,3.13 7,7s-3.13,7 -7,7z"/>
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="190" y="96" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Simulation</text>
+  <rect x="394" y="68" width="112" height="28" rx="14" fill="#3B82F6" fill-opacity="0.20" stroke="#93C5FD" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="450" y="87" text-anchor="middle" fill="#DBEAFE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">LiquidGeo v1.0</text>
+
+  <text x="190" y="130" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">4D Kinematic Location &amp; Multi-Constellation GNSS Telemetry Simulator for Android</text>
+  <text x="190" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">实时液态玻璃光学折射 · OU 随机游走运动学引擎 · 三系坐标纠偏 · 简/繁/英三语切换</text>
+
+  <!-- Feature Glass Pills (evenly aligned grid) -->
+  <g transform="translate(68, 198)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">
+    <rect x="0" y="0" width="136" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="68" y="21" text-anchor="middle" fill="#E2E8F0">Jetpack Compose</text>
+
+    <rect x="148" y="0" width="150" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="223" y="21" text-anchor="middle" fill="#E2E8F0">Liquid Glass Backdrop</text>
+
+    <rect x="310" y="0" width="176" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="398" y="21" text-anchor="middle" fill="#E2E8F0">WGS-84 / GCJ-02 / BD-09</text>
+
+    <rect x="498" y="0" width="142" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="569" y="21" text-anchor="middle" fill="#E2E8F0">NMEA-0183 Stream</text>
+
+    <rect x="652" y="0" width="172" height="34" rx="17" fill="#3B82F6" fill-opacity="0.22" stroke="#93C5FD" stroke-opacity="0.35"/>
+    <text x="738" y="21" text-anchor="middle" fill="#EFF6FF">Android 8.0+ · Mock API</text>
+  </g>
+</svg>

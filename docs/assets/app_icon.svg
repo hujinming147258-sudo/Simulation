@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 108 108">
+  <defs>
+    <clipPath id="squircle">
+      <rect x="4" y="4" width="100" height="100" rx="24" ry="24"/>
+    </clipPath>
+    <linearGradient id="simBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <radialGradient id="glassHalo" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="0" y="0" width="108" height="108" fill="url(#simBg)"/>
+    <path d="M0,54a54,54 0,1 0,108,0a54,54 0,1 0,-108,0" fill="#1E40AF" fill-opacity="0.45"/>
+    <circle cx="54" cy="54" r="30" fill="url(#glassHalo)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+    <path fill="#FFFFFF" d="M54,28c-10.49,0 -19,8.51 -19,19c0,14.25 19,33 19,33s19,-18.75 19,-33c0,-10.49 -8.51,-19 -19,-19zM54,54c-3.87,0 -7,-3.13 -7,-7s3.13,-7 7,-7s7,3.13 7,7s-3.13,7 -7,7z"/>
+  </g>
+  <rect x="4.5" y="4.5" width="99" height="99" rx="23.5" ry="23.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+</svg>
