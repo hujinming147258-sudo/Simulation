@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  
+  <defs>
+    <linearGradient id="smmj_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F8FC"/>
+      <stop offset="50%" stop-color="#EEF2F8"/>
+      <stop offset="100%" stop-color="#E6ECF5"/>
+    </linearGradient>
+    <radialGradient id="smmj_caustic1" cx="20%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#DCE6F3" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#DCE6F3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="smmj_caustic2" cx="84%" cy="84%" r="54%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#D6E1F0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#D6E1F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="smmj_glass" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="smmj_subglass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F7FB" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.74"/>
+    </linearGradient>
+    <linearGradient id="smmj_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="smmj_sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="smmj_lens" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.97"/>
+      <stop offset="55%" stop-color="#F7FAFE" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.93"/>
+    </linearGradient>
+    <linearGradient id="smmj_accent_glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="1.0"/>
+    </linearGradient>
+    <linearGradient id="smmj_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="smmj_shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="smmj_pill_shadow" x="-12%" y="-18%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  
+  <rect width="960" height="360" rx="28" fill="url(#smmj_bg)"/>
+  <ellipse cx="192" cy="65" rx="422" ry="238" fill="url(#smmj_caustic1)"/>
+  <ellipse cx="787" cy="302" rx="422" ry="223" fill="url(#smmj_caustic2)"/>
+  <path d="M -20 266 Q 307 166 614 245 T 980 158" fill="none" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="26"/>
+  <path d="M -20 101 Q 432 36 980 122" fill="none" stroke="#FFFFFF" stroke-opacity="0.50" stroke-width="18"/>
+  <rect x="0.75" y="0.75" width="958.5" height="358.5" rx="27.25" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <text x="32" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#18181B" letter-spacing="0.4">MAP HUD &amp; FLOATING JOYSTICK · 地图控制浮层、悬浮摇杆与巡航预设</text>
+  <g filter="url(#smmj_pill_shadow)">
+    <rect x="790" y="18" width="142" height="28" rx="14" fill="url(#smmj_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="861" y="36" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#2563EB">GPX / KML 支持</text>
+  </g>
+
+  <!-- LEFT PANEL (x=28, w=442, h=282): Real MapScreen HUD -->
+  
+  <g filter="url(#smmj_shadow)">
+    <rect x="28" y="56" width="442" height="282" rx="24" fill="url(#smmj_glass)" stroke="url(#smmj_rim)" stroke-width="1.2"/>
+    <path d="M 52 57.2 L 446 57.2 A 24 24 0 0 1 468.8 80 L 468.8 104.0 Q 249.0 82.0 29.2 104.0 L 29.2 80 A 24 24 0 0 1 52 57.2 Z" fill="url(#smmj_sheen)"/>
+    <line x1="52" y1="336.8" x2="446" y2="336.8" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="1"/>
+  </g>
+  <text x="52" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#18181B">地图交互浮层 · MapScreen</text>
+
+  <!-- Real Search Bar -->
+  <rect x="52" y="98" width="394" height="34" rx="17" fill="#F4F7FB" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="71" cy="115" r="5" fill="none" stroke="#64748B" stroke-width="1.6"/>
+  <line x1="75" y1="119" x2="79" y2="123" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="89" y="119" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" fill="#64748B">搜索地名或粘贴 纬度,经度</text>
+
+  <!-- Light LiquidTileMap canvas with target pin vs real GPS dot -->
+  <rect x="52" y="142" width="394" height="114" rx="16" fill="#F2F5FA" stroke="#E2E8F0" stroke-width="1"/>
+  <path d="M 52 178 L 446 178 M 52 216 L 446 216 M 148 142 L 148 256 M 248 142 L 248 256 M 348 142 L 348 256" stroke="#E2E8F0" stroke-width="1"/>
+  <!-- Route path preview -->
+  <path d="M 102 224 C 154 206, 204 176, 266 190 C 314 200, 356 176, 392 170" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <!-- Real device GPS dot vs Selected target pin -->
+  <circle cx="102" cy="224" r="5" fill="#18181B" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="392" cy="170" r="14" fill="#2563EB" fill-opacity="0.14"/>
+  <circle cx="392" cy="170" r="5.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Floating WGS-84 coordinate pill inside map -->
+  <rect x="66" y="154" width="186" height="24" rx="12" fill="url(#smmj_lens)" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="159" y="170" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" fill="#18181B">WGS-84 · 31.2304, 121.4737</text>
+
+  <!-- Real 3-Mode Segmented Control (定点驻留 | 路径巡航 | 摇杆漫游) -->
+  <rect x="52" y="268" width="276" height="36" rx="18" fill="#EEF2F7"/>
+  <rect x="55" y="271" width="90" height="30" rx="15" fill="#FFFFFF" filter="url(#smmj_pill_shadow)"/>
+  <text x="100" y="290" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#2563EB">定点驻留</text>
+  <text x="190" y="290" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#64748B">路径巡航</text>
+  <text x="280" y="290" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#64748B">摇杆漫游</text>
+
+  <!-- Start Simulation Pill -->
+  <rect x="338" y="268" width="108" height="36" rx="18" fill="url(#smmj_accent_glass)"/>
+  <line x1="354" y1="269.2" x2="430" y2="269.2" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="392" y="290" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">开始模拟</text>
+
+  <!-- RIGHT PANEL (x=490, w=442, h=282): Real JoystickOverlayManager + RouteScreen -->
+  
+  <g filter="url(#smmj_shadow)">
+    <rect x="490" y="56" width="442" height="282" rx="24" fill="url(#smmj_glass)" stroke="url(#smmj_rim)" stroke-width="1.2"/>
+    <path d="M 514 57.2 L 908 57.2 A 24 24 0 0 1 930.8 80 L 930.8 104.0 Q 711.0 82.0 491.2 104.0 L 491.2 80 A 24 24 0 0 1 514 57.2 Z" fill="url(#smmj_sheen)"/>
+    <line x1="514" y1="336.8" x2="908" y2="336.8" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="1"/>
+  </g>
+  <text x="514" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#18181B">悬浮摇杆与速度档位 · Joystick &amp; Route</text>
+  <text x="514" y="103" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" fill="#64748B">360° 系统悬浮控制盘 · 6 档运动速度与三类巡航循环</text>
+
+  <!-- Left Sub-card: 360° Liquid Glass Joystick (w=160) -->
+  
+    <rect x="514" y="120" width="160" height="198" rx="18" fill="url(#smmj_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="532" y1="121" x2="656" y2="121" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="594" y="144" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#18181B">360° 悬浮摇杆</text>
+  <g transform="translate(594, 214)">
+    <circle r="48" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <circle r="30" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="-48" y1="0" x2="48" y2="0" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="0" y1="-48" x2="0" y2="48" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Stick knob pushed NE -->
+    <line x1="0" y1="0" x2="18" y2="-16" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="18" cy="-16" r="15" fill="url(#smmj_accent_glass)" filter="url(#smmj_pill_shadow)"/>
+    <circle cx="15" cy="-20" r="4" fill="#FFFFFF" fill-opacity="0.45"/>
+  </g>
+  <text x="594" y="294" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="10.5" fill="#64748B">航向 048° · 5.5 m/s</text>
+
+  <!-- Right Sub-card: 6 Speed Presets & 3 Loop Modes (x=688..908, w=220) -->
+  
+    <rect x="688" y="120" width="220" height="198" rx="18" fill="url(#smmj_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="706" y1="121" x2="890" y2="121" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="704" y="144" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#18181B">6 档真实速度预设</text>
+  <!-- 2x3 grid inside x=704..892 (3x58 + 2x7 = 188) -->
+  <g>
+    <rect x="704" y="156" width="58" height="28" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="733" y="174" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#64748B">静止</text>
+    <rect x="769" y="156" width="58" height="28" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="798" y="174" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#64748B">步行</text>
+    <rect x="834" y="156" width="58" height="28" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="863" y="174" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#64748B">慢跑</text>
+
+    <rect x="704" y="192" width="58" height="28" rx="10" fill="url(#smmj_accent_glass)"/>
+    <text x="733" y="210" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">骑行</text>
+    <rect x="769" y="192" width="58" height="28" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="798" y="210" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#64748B">驾车</text>
+    <rect x="834" y="192" width="58" height="28" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="863" y="210" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#64748B">高铁</text>
+  </g>
+
+  <line x1="704" y1="234" x2="892" y2="234" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="704" y="254" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="700" fill="#18181B">路径巡航循环模式</text>
+  <rect x="704" y="266" width="58" height="26" rx="13" fill="#2563EB" fill-opacity="0.10"/>
+  <text x="733" y="283" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="700" fill="#2563EB">单次</text>
+  <rect x="769" y="266" width="58" height="26" rx="13" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="798" y="283" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="600" fill="#64748B">往返</text>
+  <rect x="834" y="266" width="58" height="26" rx="13" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="863" y="283" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="600" fill="#64748B">循环</text>
+</svg>
