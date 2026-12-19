@@ -1,74 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280">
+  
   <defs>
-    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1220"/>
-      <stop offset="55%" stop-color="#111C31"/>
-      <stop offset="100%" stop-color="#0D1729"/>
+    <linearGradient id="smh_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F8FC"/>
+      <stop offset="50%" stop-color="#EEF2F8"/>
+      <stop offset="100%" stop-color="#E6ECF5"/>
     </linearGradient>
-    <radialGradient id="ambientLeft" cx="20%" cy="35%" r="48%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+
+    <!-- Ambient daylight caustics behind translucent glass -->
+    <radialGradient id="smh_caustic1" cx="20%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#DCE6F3" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#DCE6F3" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="ambientRight" cx="85%" cy="68%" r="45%">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    <radialGradient id="smh_caustic2" cx="84%" cy="84%" r="54%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#D6E1F0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#D6E1F0" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+
+    <!-- Translucent Liquid Glass body with internal light bounce -->
+    <linearGradient id="smh_glass" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.78"/>
     </linearGradient>
-    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#3B82F6"/>
-      <stop offset="100%" stop-color="#1D4ED8"/>
+
+    <!-- Recessed frosted sub-surface -->
+    <linearGradient id="smh_subglass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F7FB" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.74"/>
     </linearGradient>
-    <pattern id="geoGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
+
+    <!-- Pure neutral optical rim (white specular top -> soft silver bottom; ZERO neon/color) -->
+    <linearGradient id="smh_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <!-- Top optical specular sheen -->
+    <linearGradient id="smh_sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Active liquid lens capsule -->
+    <linearGradient id="smh_lens" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.97"/>
+      <stop offset="55%" stop-color="#F7FAFE" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.93"/>
+    </linearGradient>
+
+    <!-- Single brand accent refractive pill -->
+    <linearGradient id="smh_accent_glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="1.0"/>
+    </linearGradient>
+
+    <!-- Soft single-accent area fill -->
+    <linearGradient id="smh_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <!-- Neutral soft ambient elevation shadows (ZERO colored glow) -->
+    <filter id="smh_shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="smh_pill_shadow" x="-12%" y="-18%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
   </defs>
-
-  <rect width="960" height="300" rx="22" fill="url(#heroBg)"/>
-  <rect width="960" height="300" rx="22" fill="url(#geoGrid)"/>
-  <rect width="960" height="300" rx="22" fill="url(#ambientLeft)"/>
-  <rect width="960" height="300" rx="22" fill="url(#ambientRight)"/>
-
-  <!-- Subtle topographic contour arcs -->
-  <path d="M580,20 C670,95 790,50 960,120" fill="none" stroke="#60A5FA" stroke-opacity="0.13" stroke-width="1.2"/>
-  <path d="M540,65 C655,140 800,90 960,175" fill="none" stroke="#60A5FA" stroke-opacity="0.09" stroke-width="1.2"/>
-  <path d="M630,275 C730,195 835,235 950,190" fill="none" stroke="#38BDF8" stroke-opacity="0.11" stroke-width="1.2"/>
-
-  <!-- Main frosted glass container -->
-  <rect x="34" y="34" width="892" height="232" rx="20" fill="url(#glassCard)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
-
-  <!-- Embedded App Icon -->
-  <g transform="translate(68, 66)">
-    <rect x="0" y="0" width="96" height="96" rx="22" fill="url(#iconGrad)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
-    <circle cx="48" cy="48" r="27" fill="#FFFFFF" fill-opacity="0.18"/>
-    <path fill="#FFFFFF" transform="translate(-1.5,-1.5) scale(0.91)" d="M54,28c-10.49,0 -19,8.51 -19,19c0,14.25 19,33 19,33s19,-18.75 19,-33c0,-10.49 -8.51,-19 -19,-19zM54,54c-3.87,0 -7,-3.13 -7,-7s3.13,-7 7,-7s7,3.13 7,7s-3.13,7 -7,7z"/>
+  
+  <rect width="960" height="280" rx="28" fill="url(#smh_bg)"/>
+  <ellipse cx="192" cy="50" rx="422" ry="185" fill="url(#smh_caustic1)"/>
+  <ellipse cx="787" cy="235" rx="422" ry="174" fill="url(#smh_caustic2)"/>
+  <!-- Subtle optical refraction ribbons passing behind translucent glass -->
+  <path d="M -20 207 Q 307 129 614 190 T 980 123" fill="none" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="26"/>
+  <path d="M -20 78 Q 432 28 980 95" fill="none" stroke="#FFFFFF" stroke-opacity="0.50" stroke-width="18"/>
+  <rect x="0.75" y="0.75" width="958.5" height="278.5" rx="27.25" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+  
+  <g filter="url(#smh_shadow)">
+    <rect x="28" y="26" width="904" height="228" rx="26" fill="url(#smh_glass)" stroke="url(#smh_rim)" stroke-width="1.2"/>
+    <path d="M 54 27.2 L 906 27.2 A 26 26 0 0 1 930.8 52 L 930.8 74.0 Q 480.0 52.0 29.2 74.0 L 29.2 52 A 26 26 0 0 1 54 27.2 Z" fill="url(#smh_sheen)"/>
+    <line x1="54" y1="252.8" x2="906" y2="252.8" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="1"/>
   </g>
 
-  <!-- Brand Typography -->
-  <text x="190" y="96" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Simulation</text>
-  <rect x="394" y="68" width="112" height="28" rx="14" fill="#3B82F6" fill-opacity="0.20" stroke="#93C5FD" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="450" y="87" text-anchor="middle" fill="#DBEAFE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">LiquidGeo v1.0</text>
+  <!-- Real Simulation App Icon (matches app_icon.svg: cobalt squircle + soft white ring + white pin) -->
+  <g transform="translate(64, 58)" filter="url(#smh_pill_shadow)">
+    <rect width="96" height="96" rx="24" fill="#2563EB"/>
+    <circle cx="48" cy="48" r="30" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.2"/>
+    <path d="M 48 25 C 37.5 25 29 33.5 29 44 C 29 57.5 48 73 48 73 C 48 73 67 57.5 67 44 C 67 33.5 58.5 25 48 25 Z" fill="#FFFFFF"/>
+    <circle cx="48" cy="43" r="7.5" fill="#2563EB"/>
+  </g>
 
-  <text x="190" y="130" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">4D Kinematic Location &amp; Multi-Constellation GNSS Telemetry Simulator for Android</text>
-  <text x="190" y="156" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">实时液态玻璃光学折射 · OU 随机游走运动学引擎 · 三系坐标纠偏 · 简/繁/英三语切换</text>
+  <text x="188" y="98" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="40" font-weight="700" fill="#18181B" letter-spacing="-0.8">Simulation</text>
+  <rect x="404" y="70" width="124" height="32" rx="16" fill="url(#smh_lens)" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="466" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#2563EB">LiquidGeo v1.0</text>
 
-  <!-- Feature Glass Pills (evenly aligned grid) -->
-  <g transform="translate(68, 198)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">
-    <rect x="0" y="0" width="136" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="68" y="21" text-anchor="middle" fill="#E2E8F0">Jetpack Compose</text>
+  <text x="188" y="130" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="16" font-weight="500" fill="#18181B">4D Kinematic Location &amp; Multi-Constellation GNSS Telemetry Simulator</text>
+  <text x="188" y="154" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" fill="#64748B">实时液态玻璃光学折射 · OU 随机游走运动学引擎 · 三系坐标纠偏 · 简 / 繁 / 英三语界面</text>
 
-    <rect x="148" y="0" width="150" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="223" y="21" text-anchor="middle" fill="#E2E8F0">Liquid Glass Backdrop</text>
+  <!-- 4 Mathematically Symmetric Glass Feature Pills -->
+  <g filter="url(#smh_pill_shadow)">
+    <rect x="64"  y="190" width="196" height="36" rx="18" fill="url(#smh_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="162" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#18181B">Jetpack Compose</text>
 
-    <rect x="310" y="0" width="176" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="398" y="21" text-anchor="middle" fill="#E2E8F0">WGS-84 / GCJ-02 / BD-09</text>
+    <rect x="276" y="190" width="196" height="36" rx="18" fill="url(#smh_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="374" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#18181B">WGS-84 · GCJ-02 · BD-09</text>
 
-    <rect x="498" y="0" width="142" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="569" y="21" text-anchor="middle" fill="#E2E8F0">NMEA-0183 Stream</text>
+    <rect x="488" y="190" width="196" height="36" rx="18" fill="url(#smh_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="586" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#18181B">NMEA-0183 Stream</text>
 
-    <rect x="652" y="0" width="172" height="34" rx="17" fill="#3B82F6" fill-opacity="0.22" stroke="#93C5FD" stroke-opacity="0.35"/>
-    <text x="738" y="21" text-anchor="middle" fill="#EFF6FF">Android 8.0+ · Mock API</text>
+    <rect x="700" y="190" width="196" height="36" rx="18" fill="url(#smh_accent_glass)"/>
+    <line x1="718" y1="191.2" x2="878" y2="191.2" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="798" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Android 8.0+ · Mock API</text>
   </g>
 </svg>
